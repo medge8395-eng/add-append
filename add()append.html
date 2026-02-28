@@ -1,0 +1,41 @@
+<html>
+<head>
+<title> add methods</title>
+<style>
+body
+{
+border:12px groove beige;
+}
+</style>
+</head>
+<body bgcolor="silver">
+<br><br>
+<button id="btn1"> append</button><br><br>
+<button id="btn2"> prepend</button><br><br>
+<ul>
+<li>BCA-A</li>
+<li>BSC-A</li>
+<li>BCS-A</li>
+</ul>
+<ol>
+<li>BCA-B</li>
+<li>BSC-B</li>
+<li>BCS-B</li>
+</ol>
+<script src="jquery.js"></script>
+<script>
+$(document).ready(function(){
+$("#btn1").click(function(){
+$("ul").append("<li><mark>MCA-A</mark></li>");
+$("ol").append("<li><mark>MCA-B</mark></li>");
+});
+$("#btn2").click(function(){
+$("ul").prepend("<li><mark>COMPUTER SCEINCE</mark></li>");
+});
+$("#btn1").click(function(){
+$('body').append("<img src='img3.jpg'>");
+});
+});
+</script>
+</body>
+</html>
